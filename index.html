@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts - Elegant Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body class="sunny">
+    <!-- Background will change dynamically! -->
+    
+    <div class="container">
+        <!-- Search Section -->
+        <div class="search-section">
+            <h1 class="app-title">Weather</h1>
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="cityInput" 
+                    placeholder="Search for a city..."
+                    autocomplete="off"
+                >
+                <button id="searchBtn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16zM19 19l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <button id="locationBtn" title="Use current location">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M10 2v2m0 12v2M18 10h-2M4 10H2m14.071-5.071l-1.414 1.414M7.343 14.657l-1.414 1.414m9.142 0l-1.414-1.414M7.343 5.343L5.929 3.929M13 10a3 3 0 11-6 0 3 3 0 016 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="temp-toggle">
+                <button class="active" data-unit="celsius">°C</button>
+                <button data-unit="fahrenheit">°F</button>
+            </div>
+        </div>
+
+        <!-- Weather Display -->
+        <div id="weatherDisplay">
+            <div class="welcome-message">
+                <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                    <path d="M30 45c8.284 0 15-6.716 15-15s-6.716-15-15-15-15 6.716-15 15 6.716 15 15 15z" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    <path d="M30 5v5m0 40v5M55 30h-5M10 30H5m42.426-17.426l-3.535 3.535M16.109 43.891l-3.535 3.535m35.852 0l-3.535-3.535M16.109 16.109l-3.535-3.535" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <p>Search for a city to see the weather</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
